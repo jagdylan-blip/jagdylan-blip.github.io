@@ -1,0 +1,20 @@
+{
+  "name": "spotify-wrapped-unl",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "hyperframes preview",
+    "check": "hyperframes check",
+    "render": "hyperframes render -o ../exports/wrapped_unl_2026.mp4",
+    "build": "../.venv/bin/python ../scripts/build_edit.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "hyperframes": "^0.10.10"
+  },
+  "type": "module",
+  "private": true
+}

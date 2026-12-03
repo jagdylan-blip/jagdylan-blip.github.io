@@ -1,0 +1,14 @@
+# Large or private media — kept local only
+*.zip
+footage/
+transcripts/
+exports/wrapped_unl_2026.mp4
+project/assets/aroll.mp4
+project/build/
+music_sfx/
+
+# Tools and environments
+.venv/
+tools/
+project/node_modules/
+.DS_Store

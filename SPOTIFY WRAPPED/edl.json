@@ -1,0 +1,73 @@
+{
+  "_readme": "Edit decision list. Times are seconds in the SOURCE clip. 'chapter' starts a chapter card at that segment. 'overlays' times ('at') are SOURCE-clip seconds. zoom = [scale, centerX 0-1, centerY 0-1]. Run scripts/build_edit.py after changing.",
+  "clips": {
+    "B":  "Brandon Jurgens_20261202_130105",
+    "F1": "Fisher Madsen_fishnsydney1",
+    "F2": "Fisher Madsen_fishnsydney2",
+    "H":  "Hannah_Nazarenus_IMG_9715",
+    "I":  "Izabell_Escobar_IMG_5208",
+    "J":  "Jagger_Hopkins_IMG_7432",
+    "K":  "Kal_O’Bryant_IMG_7069",
+    "KK": "Kalen_Krohn_jalenspotify",
+    "N":  "Natalie Hill_IMG_0184",
+    "X":  "Noora Mohamed Jr_IMG_3176",
+    "R":  "Noora Mohamed Jr_IMG_3178",
+    "S":  "Sophie_Farrell_IMG_4625"
+  },
+  "fixes": {"Hosier": "Hozier", "Graham": "Gramm", "Conn": "Kahan", "Ryan": "Bryan", "Remy": "Remi", "Loki": "Lowkey", "wrapped": "Wrapped", "Rap": "Wrapped"},
+  "segments": [
+    {"c": "F1", "in": 4.05, "out": 6.10, "zoom": [1.6, 0.52, 0.45], "section": "hook"},
+    {"c": "N",  "in": 12.70, "out": 15.30, "overlays": [{"type": "stat", "at": 14.14, "big": "TOP 0.05%", "small": "George Ezra"}]},
+    {"c": "S",  "in": 27.75, "out": 29.75, "overlays": [{"type": "stat", "at": 27.90, "big": "TOP 0.5%", "small": "Chris Brown"}]},
+    {"c": "X",  "in": 16.70, "out": 18.90, "mute": true, "title": true},
+
+    {"c": "H",  "in": 2.50, "out": 5.20, "chapter": ["01", "TOP ARTIST"]},
+    {"c": "S",  "in": 3.55, "out": 9.25},
+    {"c": "S",  "in": 10.70, "out": 12.95},
+    {"c": "F2", "in": 4.90, "out": 9.95, "zoom": [1.7, 0.48, 0.42]},
+
+    {"c": "F1", "in": 9.45, "out": 13.75, "zoom": [1.6, 0.52, 0.45], "chapter": ["02", "TOP SONG"],
+     "overlays": [{"type": "stat", "at": 12.6, "big": "1987", "small": "Lou Gramm · Midnight Blue"}]},
+    {"c": "B",  "in": 5.20, "out": 8.50,
+     "overlays": [{"type": "stat", "at": 6.9, "big": "BROADWAY", "small": "Anastasia: The Musical"}]},
+
+    {"c": "N",  "in": 15.15, "out": 20.20, "chapter": ["03", "TOP FAN"],
+     "overlays": [{"type": "lower", "at": 15.6, "name": "Alex"},
+                  {"type": "stat", "at": 16.66, "big": "TOP 0.5%", "small": "Luke Combs"},
+                  {"type": "stat", "at": 19.28, "big": "TOP 0.5%", "small": "Billy Joel"}]},
+    {"c": "KK", "in": 15.80, "out": 22.35,
+     "overlays": [{"type": "lower", "at": 15.9, "name": "Jalen"},
+                  {"type": "stat", "at": 17.58, "big": "TOP 0.1%", "small": "Dijon (#5 artist??)"}]},
+    {"c": "J",  "in": 55.35, "out": 58.90, "stabilize": true, "zoom": [1.12, 0.5, 0.45],
+     "overlays": [{"type": "lower", "at": 55.4, "name": "Ethan"},
+                  {"type": "stat", "at": 56.3, "big": "TOP 0.7%", "small": "Remi Wolf"}]},
+    {"c": "I",  "in": 10.85, "out": 16.55,
+     "overlays": [{"type": "lower", "at": 10.9, "name": "Effie", "sub": "Senior · Biology & Psych"},
+                  {"type": "stat", "at": 13.72, "big": "TOP 10%", "small": "“Mystical ambience”"}]},
+    {"c": "F2", "in": 27.55, "out": 34.80, "zoom": [1.7, 0.48, 0.42],
+     "overlays": [{"type": "stat", "at": 28.9, "big": "TOP 7%", "small": "My Brother, My Brother and Me (podcast)"}]},
+
+    {"c": "KK", "in": 24.75, "out": 27.50, "chapter": ["04", "LISTENING AGE"],
+     "overlays": [{"type": "age", "at": 25.28, "value": "72"}]},
+    {"c": "K",  "in": 22.85, "out": 24.65,
+     "overlays": [{"type": "age", "at": 22.98, "value": "73"}]},
+    {"c": "R",  "in": 29.90, "out": 33.10, "zoom": [1.35, 0.6, 0.62],
+     "overlays": [{"type": "lower", "at": 29.95, "name": "Richard"},
+                  {"type": "age", "at": 30.32, "value": "43"}]},
+
+    {"c": "K",  "in": 37.25, "out": 40.80, "chapter": ["05", "MINUTES"],
+     "overlays": [{"type": "count", "at": 37.46, "value": 35000, "small": "minutes"}]},
+    {"c": "R",  "in": 14.45, "out": 18.70, "zoom": [1.35, 0.6, 0.62],
+     "overlays": [{"type": "count", "at": 16.44, "value": 28253, "small": "minutes"}]},
+    {"c": "X",  "in": 23.95, "out": 27.00,
+     "overlays": [{"type": "lower", "at": 24.0, "name": "Max"},
+                  {"type": "count", "at": 24.84, "value": 44182, "small": "minutes"}]},
+    {"c": "R",  "in": 35.30, "out": 38.00, "zoom": [1.35, 0.6, 0.62],
+     "overlays": [{"type": "stat", "at": 37.0, "big": "200 GENRES", "small": "Red Dirt Country → Metal"}]},
+    {"c": "R",  "in": 40.50, "out": 42.20, "zoom": [1.35, 0.6, 0.62]},
+
+    {"c": "J",  "in": 14.75, "out": 19.10, "stabilize": true, "zoom": [1.12, 0.5, 0.45], "section": "closer"},
+    {"c": "J",  "in": 19.84, "out": 23.90, "stabilize": true, "zoom": [1.12, 0.5, 0.45]},
+    {"c": "J",  "in": 23.90, "out": 26.60, "stabilize": true, "zoom": [1.12, 0.5, 0.45], "mute": true, "endcard": true}
+  ]
+}
