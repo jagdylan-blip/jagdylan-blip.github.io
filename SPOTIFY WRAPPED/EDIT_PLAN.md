@@ -2,7 +2,9 @@
 
 > **Status (Dec 2):** first cut rendered to `exports/wrapped_unl_2026.mp4` (94s), with `exports/captions.srt`.
 > The cut lives in `edl.json`. To change it, edit that file and run `.venv/bin/python scripts/build_edit.py`, then `cd project && npx hyperframes render -o ../exports/wrapped_unl_2026.mp4`.
-> Changes from the plan below: Brandon's "Hozier", Max's "Zach Bryan", Kal's 0.1%, Hannah's song, Mackenzie and Ethan's listening age were cut for time. The hook uses "messy", then 0.05% (Alex), then 0.5% (Chris Brown fan). No music bed yet. Only first names that were said on camera are shown.
+> Changes from the plan below: Brandon's "Hozier", Max's "Zach Bryan", Kal's 0.1%, Hannah's song, Mackenzie and Ethan's listening age were cut for time. The hook uses "messy", then 0.05% (Alex), then 0.5% (Chris Brown fan). Only first names that were said on camera are shown.
+>
+> **Music (Dec 2):** an original synth-pop bed (120 BPM, Am–F–C–G), synthesized by `scripts/make_music.py`, so it is royalty-free. The drop lands on the title card and it strips down under the closer. `scripts/add_music.py` ducks it about 18 dB under the voices and writes `exports/wrapped_unl_2026_music.mp4` and `_web_music.mp4` (−14 LUFS). After any re-render, run `make_music.py`, then `add_music.py`. To change the level, use `add_music.py --music-db -8` (louder) or `-12` (quieter). If you'd rather use a trending sound in the TikTok/IG app, post the version without music.
 
 **Deliverable:** ~90s vertical social video (1080×1920, 30fps), word-by-word captions, animated stat cards and chapter titles built in HyperFrames.
 **Source:** 13 clips, about 7.7 min total, all shot vertically on phones. Full transcripts are in `transcripts/` (`.txt`, `.srt`, and `.json` with word timings).
