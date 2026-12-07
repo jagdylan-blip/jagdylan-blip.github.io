@@ -7,6 +7,7 @@ Original clips stay in this main folder. Tools live in `~/.video-tools`.
 | Make 1080x1920 editing copies | `scripts/make_proxies.sh` |
 | Transcribe the clips | `scripts/transcribe.sh` |
 | Download a video | `scripts/download.sh "URL"` |
+| Find the cuts in a video | `source env.sh && scenedetect -i "downloads/FILE.mp4" -o build detect-content list-scenes` |
 | Use the tools directly | `source env.sh` |
 | Preview motion graphics | `source env.sh && cd motion && hyperframes preview` |
 | Render motion graphics | `source env.sh && cd motion && hyperframes render -o ../exports/graphics.mp4` |
